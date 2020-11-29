@@ -8,10 +8,9 @@
 ### A. Contents
 ### B. Motivation
 ### C. Target Consumer
-### D. Key Features
-### E. Technology
-### F. Member Roles
-### G. Timeline
+### D. Technology
+### E.Member Roles
+### F. Timeline
 <br>
 
 ## Ⅲ. Presentation
