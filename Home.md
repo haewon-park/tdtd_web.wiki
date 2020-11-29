@@ -7,10 +7,11 @@
 ## Ⅱ. [Proposal](https://github.com/haewon-park/tdtd_web/wiki/Proposal)
 ### A. Contents
 ### B. Motivation
-### C. Key Features
-### D. Technology
-### E. Member Roles
-### F. Timeline
+### C. Target Consumer
+### D. Key Features
+### E. Technology
+### F. Member Roles
+### G. Timeline
 <br>
 
 ## Ⅲ. Presentation
