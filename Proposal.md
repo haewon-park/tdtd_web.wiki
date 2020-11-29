@@ -47,8 +47,7 @@ People who have an anxiety disorder
 | 서경호 | 안세훈 | 강민지 | 박해원 |
 | :---- | :---- | :---- | :---- |
 | Survey chatbot   | Survey facial recognition    | Survey IoT technique | Survey anxiety disorder   |
-| Modify PPT | Document activities | Make a PPT/Prototype | Make a PPT/Presentation
- |
+| Modify PPT | Document activities | Make a PPT/Prototype | Make a PPT/Presentation|
 
 ## Timeline
 | From.       | To.        | Do.                                            |
