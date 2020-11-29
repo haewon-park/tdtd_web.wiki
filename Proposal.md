@@ -46,13 +46,13 @@ People who have an anxiety disorder
 | Modify PPT | Document activities | Make a PPT/Prototype | Make a PPT/Presentation|
 
 ## Timeline
-| From.       | To.        | Do.                                            |
-| ----------- | ---------- | :--------------------------------------------- |
-| 2020.07     | 2020.09    | Collect psychology data set                    |
-|             |            | Develop web chat bot                           |
-| 2020.10     | 2020.11    | Develop IoT                                    |
-|             |            | Develop android app                            |
-| 2020.12     | 2021.02    | Gathering test data                            |
-|             |            | Testing                                        |
-| 2021.03     | 2021.06    | Documentation                                  |
-|             |            | Marketing                                      |
+| From.       | To.        | Do.                                                      |
+| ----------- | ---------- | :------------------------------------------------------- |
+| 2020.07     | 2020.09    | Collect psychology data set                              |
+|             |            | Develop web chat bot                                     |
+| 2020.10     | 2020.11    | Develop IoT                                              |
+|             |            | Develop android app                                      |
+| 2020.12     | 2021.02    | Gathering test data                                      |
+|             |            | Testing                                                  |
+| 2021.03     | 2021.06    | Documentation                                            |
+|             |            | Marketing                                                |
