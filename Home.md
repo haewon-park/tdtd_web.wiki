@@ -22,7 +22,7 @@
 [![tdtd_web](https://user-images.githubusercontent.com/65820741/100544215-7fc50180-3297-11eb-9ed8-8635d4ff6c7d.png)](https://www.youtube.com/watch?v=sFlAOgIOLhY&t=35s)
 <br>
 ### C. Final
-**3학년 2학기 발표 영상 촬영 시 추가 예정**
+**4학년 1학기 발표 영상 촬영 시 추가 예정**
 [![tdtd_web](https://user-images.githubusercontent.com/65820741/100544215-7fc50180-3297-11eb-9ed8-8635d4ff6c7d.png)](https://www.youtube.com/watch?v=sFlAOgIOLhY&t=35s)
 <br>
 
