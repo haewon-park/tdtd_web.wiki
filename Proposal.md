@@ -1,32 +1,29 @@
 ## Contents
-### Pet Diary <br>
+### Chat bot <br>
 ```
-For recording pets' condition as video or picture
-For leaving a vaccination record 
+For people with anxiety disorder
 ```
-### Chart of Weight <br>
+### Color Therapy <br>
 ```
-For showing pets' weight changes in a chart form
+For stability
 ```
-### Community System 
+### Collective Intelligence <br>
 ```
-Community for sharing information of companion animals
+Community for sharing information of stability
 ```
-### Map <br>
+
+## Motivation
 ```
-For helping users to find animal hospitals around users represented by a map 
+Drug therapy is used as a factor to reduce anxiety in people with current have anxiety disorders. But medication is not the fundamental solution to anxiety disorders.
+
+People with anxiety need elements that can give them continuous care and confidence.
+Psychological counseling is required to meet these factors, but due to time and space constraints, one cannot visit a counselor every day.
 ```
 
 ## Targeting Consumer
 ```
-People who living with companion animal(s)
+People who have an anxiety disorder
 ```
-
-## Key features
-- Pet Diary
-- Database System
-- Security
-- Android Programming
 
 ## Technology
 ### Back-end
