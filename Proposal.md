@@ -9,7 +9,7 @@ For stability
 ```
 ### Collective Intelligence <br>
 ```
-Community for sharing information of stability
+Community for sharing experiences of stability
 ```
 
 ## Motivation
@@ -44,11 +44,11 @@ People who have an anxiety disorder
 - Optical Sensor
 
 ## Member Roles
-| 한지안 | 박해원 | 유근혁 | 이소영 |
+| 서경호 | 안세훈 | 강민지 | 박해원 |
 | :---- | :---- | :---- | :---- |
-| PPT   | GUI    | Server | Wiki   |
-| Sign In, Sign Up | Community | Weight Graph | Calendar |
-| Map | Server Design | Database | App settings |
+| Survey chatbot   | Survey facial recognition    | Survey IoT technique | Survey anxiety disorder   |
+| Modify PPT | Document activities | Make a PPT/Prototype | Make a PPT/Presentation
+ |
 
 ## Timeline
 | From.       | To.        | Do.                                            |
