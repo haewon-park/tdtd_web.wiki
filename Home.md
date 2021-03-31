@@ -9,7 +9,7 @@
 ### B. Motivation
 ### C. Target Consumer
 ### D. Technology
-### E.Member Roles
+### E. Member Roles
 ### F. Timeline
 <br>
 
